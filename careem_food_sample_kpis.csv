@@ -1,0 +1,13 @@
+Metric,Previous Period,Current Period,Unit
+GMV,48.0,45.3,AED M
+Revenue,12.4,11.6,AED M
+MAU,210.0,205.0,000s
+OPU,1.95,1.9,orders
+ARPU,59.0,56.6,AED
+Conversion,8.1,6.9,%
+CAC,28.0,35.0,AED
+LTV,195.0,191.0,AED
+Repeat Rate,48.0,44.0,%
+Active Restaurants,4200.0,4050.0,restaurants
+Delivery Time,31.0,35.0,minutes
+Cancellation Rate,3.8,4.6,%
